@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://whitemission90-ui.github.io/flopxl-studio/sitemap.xml
